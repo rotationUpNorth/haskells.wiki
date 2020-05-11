@@ -1,1 +1,1 @@
-Welcome to the haskells wiki!
+Welcome to the 'haskells' wiki!
